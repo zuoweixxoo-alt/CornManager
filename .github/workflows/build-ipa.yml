@@ -1,0 +1,55 @@
+name: Build unsigned IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate app icon if missing
+        run: |
+          ICON="CornManager/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+          if [ ! -f "$ICON" ]; then
+            python3 - <<'PY'
+          import struct, zlib
+          W = H = 1024
+          rows = []
+          for y in range(H):
+              row = bytearray()
+              for x in range(W):
+                  r, g, b = 20, 90 + y * 40 // H, 45
+                  dx, dy = (x - 512) / 230.0, (y - 470) / 360.0
+                  if dx * dx + dy * dy < 1.0:
+                      grain = ((x // 64) + (y // 64)) % 2
+                      r, g, b = (250, 200, 40) if grain else (240, 175, 25)
+                  if y > 760 and abs(x - 512) < (y - 700):
+                      r, g, b = 35, 140, 70
+                  row += bytes((r, g, b))
+              rows.append(b"\x00" + bytes(row))
+          raw = b"".join(rows)
+          def chunk(tag, data):
+              c = struct.pack(">I", len(data)) + tag + data
+              return c + struct.pack(">I", zlib.crc32(tag + data) & 0xffffffff)
+          png = b"\x89PNG\r\n\x1a\n"
+          png += chunk(b"IHDR", struct.pack(">IIBBBBB", W, H, 8, 2, 0, 0, 0))
+          png += chunk(b"IDAT", zlib.compress(raw, 6))
+          png += chunk(b"IEND", b"")
+          open("CornManager/Assets.xcassets/AppIcon.appiconset/icon-1024.png", "wb").write(png)
+          PY
+          fi
+      - name: Build (no code signing)
+        run: |
+          xcodebuild -project CornManager.xcodeproj -scheme CornManager -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package unsigned IPA
+        run: |
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r CornManager-unsigned.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CornManager-unsigned-ipa
+          path: CornManager-unsigned.ipa
+          retention-days: 30
