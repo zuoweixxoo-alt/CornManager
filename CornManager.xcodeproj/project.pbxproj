@@ -1,0 +1,347 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		5CD759D4193846E4910FD9BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					39CBB80239C4607964ACEB9A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = D43226D47BD71505A2C5AC25 /* Build configuration list for PBXProject "CornManager" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5C999E731352905727541C3C;
+			productRefGroup = 6D159F361021D92BC3E10E55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39CBB80239C4607964ACEB9A /* CornManager */,
+			);
+		};
+
+		7191ACF9827E38F6C8C763DE /* CornManagerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12866E3DBBB0C327874F721 /* CornManagerApp.swift */; };
+
+		3B27A56E6BE17FE1732830BE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7589F025E96029E0804E635 /* Models.swift */; };
+
+		CC4A3F9123BFBF2721DABEC2 /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3680937F25F3E0CDAA1322BF /* SeedData.swift */; };
+
+		484D881E710B3AB0E2173125 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26E6CECD8CC5F3D8FBE3B3E2 /* Theme.swift */; };
+
+		C1E4FD6A1C33DFA0CAAC5501 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB3AFD00E7B846296B5A79A /* Components.swift */; };
+
+		E5C6384DFE968B1599537F8B /* CustomersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87FCDB3CEB2280318F1A67DD /* CustomersView.swift */; };
+
+		13DBE651324FA6C73D736FB2 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ED2DAD65BF80CE0F6EA830D /* DashboardView.swift */; };
+
+		5170AC00C906265FF54CD637 /* LedgerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E36B66F1EB8DB9CF4D14F3EE /* LedgerView.swift */; };
+
+		6A650D822B2ADCDDF5CE9B37 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BAED318540D3CB37822442A /* MoreView.swift */; };
+
+		5C038C05A7E7DE541A7D4D68 /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF576224D4D8ECB2203CD1AD /* OrdersView.swift */; };
+
+		F1E06E2751062B9962F053BA /* ProductsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F9A830F7959D74BC8D3B1EC /* ProductsView.swift */; };
+
+		E3F54537F196F8D166152864 /* PurchasesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4874558B501E9339762E18A9 /* PurchasesView.swift */; };
+
+		91E7E267D80CC4D23B8AF0AE /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A94EE4F2D3912DFC34EB98D0 /* ReportsView.swift */; };
+
+		5A513B175AC644BE4DF7DD0E /* VehiclesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E889BFE069CA4E92FFF1DC /* VehiclesView.swift */; };
+
+		912359B39005B15F533413E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD381624E89BEA467A3F6BF0 /* Assets.xcassets */; };
+
+		F12866E3DBBB0C327874F721 /* CornManagerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CornManagerApp.swift; sourceTree = "<group>"; };
+
+		A7589F025E96029E0804E635 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+
+		3680937F25F3E0CDAA1322BF /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+
+		26E6CECD8CC5F3D8FBE3B3E2 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+
+		BCB3AFD00E7B846296B5A79A /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+
+		87FCDB3CEB2280318F1A67DD /* CustomersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomersView.swift; sourceTree = "<group>"; };
+
+		8ED2DAD65BF80CE0F6EA830D /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+
+		E36B66F1EB8DB9CF4D14F3EE /* LedgerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LedgerView.swift; sourceTree = "<group>"; };
+
+		3BAED318540D3CB37822442A /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+
+		AF576224D4D8ECB2203CD1AD /* OrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+
+		5F9A830F7959D74BC8D3B1EC /* ProductsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsView.swift; sourceTree = "<group>"; };
+
+		4874558B501E9339762E18A9 /* PurchasesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchasesView.swift; sourceTree = "<group>"; };
+
+		A94EE4F2D3912DFC34EB98D0 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+
+		09E889BFE069CA4E92FFF1DC /* VehiclesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehiclesView.swift; sourceTree = "<group>"; };
+
+		FD381624E89BEA467A3F6BF0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+
+		C4AD6250DCF003F8FCBBAFA0 /* CornManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CornManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		D4BAA6CF3F4204D0B19A1276 /* CornManager */ = {
+			isa = PBXGroup;
+			children = (
+				F12866E3DBBB0C327874F721 /* CornManagerApp.swift */,
+				A1C86A29E589D48EC70B6A32 /* Models */,
+				30E55226AA05E8C3B80D9DCF /* Theme */,
+				38DF21AEF4612506D6BE5CBE /* Views */,
+				FD381624E89BEA467A3F6BF0 /* Assets.xcassets */,
+			);
+			path = CornManager;
+			sourceTree = "<group>";
+		};
+
+		A1C86A29E589D48EC70B6A32 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A7589F025E96029E0804E635 /* Models.swift */,
+				3680937F25F3E0CDAA1322BF /* SeedData.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+
+		30E55226AA05E8C3B80D9DCF /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				26E6CECD8CC5F3D8FBE3B3E2 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+
+		38DF21AEF4612506D6BE5CBE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BCB3AFD00E7B846296B5A79A /* Components.swift */,
+				87FCDB3CEB2280318F1A67DD /* CustomersView.swift */,
+				8ED2DAD65BF80CE0F6EA830D /* DashboardView.swift */,
+				E36B66F1EB8DB9CF4D14F3EE /* LedgerView.swift */,
+				3BAED318540D3CB37822442A /* MoreView.swift */,
+				AF576224D4D8ECB2203CD1AD /* OrdersView.swift */,
+				5F9A830F7959D74BC8D3B1EC /* ProductsView.swift */,
+				4874558B501E9339762E18A9 /* PurchasesView.swift */,
+				A94EE4F2D3912DFC34EB98D0 /* ReportsView.swift */,
+				09E889BFE069CA4E92FFF1DC /* VehiclesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+
+		5C999E731352905727541C3C = {
+			isa = PBXGroup;
+			children = (
+				D4BAA6CF3F4204D0B19A1276 /* CornManager */,
+				6D159F361021D92BC3E10E55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		6D159F361021D92BC3E10E55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4AD6250DCF003F8FCBBAFA0 /* CornManager.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+		39CBB80239C4607964ACEB9A /* CornManager */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8E685174BE90EC08320FD218 /* Build configuration list for PBXNativeTarget "CornManager" */;
+			buildPhases = (
+				A7BB88F141516E17F21602B2 /* Sources */,
+				71FE200D317990948E24D8EE /* Frameworks */,
+				AF5FE74DAAF3C2BCB23F9A40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CornManager;
+			productName = CornManager;
+			productReference = C4AD6250DCF003F8FCBBAFA0 /* CornManager.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+		A7BB88F141516E17F21602B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7191ACF9827E38F6C8C763DE /* CornManagerApp.swift in Sources */,
+				3B27A56E6BE17FE1732830BE /* Models.swift in Sources */,
+				CC4A3F9123BFBF2721DABEC2 /* SeedData.swift in Sources */,
+				484D881E710B3AB0E2173125 /* Theme.swift in Sources */,
+				C1E4FD6A1C33DFA0CAAC5501 /* Components.swift in Sources */,
+				E5C6384DFE968B1599537F8B /* CustomersView.swift in Sources */,
+				13DBE651324FA6C73D736FB2 /* DashboardView.swift in Sources */,
+				5170AC00C906265FF54CD637 /* LedgerView.swift in Sources */,
+				6A650D822B2ADCDDF5CE9B37 /* MoreView.swift in Sources */,
+				5C038C05A7E7DE541A7D4D68 /* OrdersView.swift in Sources */,
+				F1E06E2751062B9962F053BA /* ProductsView.swift in Sources */,
+				E3F54537F196F8D166152864 /* PurchasesView.swift in Sources */,
+				91E7E267D80CC4D23B8AF0AE /* ReportsView.swift in Sources */,
+				5A513B175AC644BE4DF7DD0E /* VehiclesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		71FE200D317990948E24D8EE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		AF5FE74DAAF3C2BCB23F9A40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				912359B39005B15F533413E3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		067617F0DB170C514E32F561 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+
+		F9A6343E99878571BED5098C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+
+		B6D426D37C7D25133D1A04A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weizuo.cornmanager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+
+		8BE376A548FC44A6E09DEAA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weizuo.cornmanager;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+
+		D43226D47BD71505A2C5AC25 /* Build configuration list for PBXProject "CornManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				067617F0DB170C514E32F561 /* Debug */,
+				F9A6343E99878571BED5098C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		8E685174BE90EC08320FD218 /* Build configuration list for PBXNativeTarget "CornManager" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6D426D37C7D25133D1A04A6 /* Debug */,
+				8BE376A548FC44A6E09DEAA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 5CD759D4193846E4910FD9BB /* Project object */;
+}
